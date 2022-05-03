@@ -1,5 +1,3 @@
-# Installation of EB3
-
 ## Description
 
 This will check and install the following packages if not already installed:
