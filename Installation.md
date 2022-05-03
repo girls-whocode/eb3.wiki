@@ -14,3 +14,9 @@ This will check and install the following packages if not already installed:
 as well as the EB3 system. The installation location will default to the ~/.local/bin/
 
 ## To install
+```sh
+git clone https://github.com/girls-whocode/eb3.git
+cd eb3
+./install.sh # sudo will be required to install the dependancy files and update the package list
+# close and reopen terminal
+```
