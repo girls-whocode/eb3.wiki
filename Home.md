@@ -2,7 +2,7 @@
 
 Take a look at the [Installation](Installation) More documentation will come!
 
-| <img src="./images/icons/here_start.png" width="32px" /> [**Overview**](Home.md) | <img src="./images/icons/application_executable.png" width="32px" /> [Modules](Modules.md) | <img src="./images/icons/applications_other.png" width="32px" /> [Libraries](Libraries.md) | <img src="./images/icons/applications_system.png" width="32px" /> [Binaries](Binaries.md) | <img src="./images/icons/desktop_preferences_theme.png" width="32px" /> [Over Rides](OverRides.md) |
+| <img src="./images/icons/here_start.png" width="32px" /> [**Overview**](Home) | <img src="./images/icons/application_executable.png" width="32px" /> [Modules](Modules) | <img src="./images/icons/applications_other.png" width="32px" /> [Libraries](Libraries) | <img src="./images/icons/applications_system.png" width="32px" /> [Binaries](Binaries) | <img src="./images/icons/desktop_preferences_theme.png" width="32px" /> [Over Rides](OverRides) |
 
 ## What is this?
 
