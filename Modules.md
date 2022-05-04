@@ -15,9 +15,9 @@
 
 ### Line by Line
 
-./etc/setdirectories
-
 **NOTE:** The ```$(config_get {config parameter})``` is gathering the information in the ./etc/conf/eb3.conf file.
+
+```./etc/setdirectories```
 
 ```shell
 eb3_BinPath=${scriptLocation}$(config_get dirSeparator)$(config_get eb3BinPath)$(config_get dirSeparator)
@@ -41,7 +41,7 @@ eb3_systemFolders=("${eb3_LogsPath}" "${eb3_BinPath}" "${eb3_CachePath}" "${eb3_
 export eb3_systemFolders
 ```
 
-The eb3_systemFolders is an array of all folders in the config file. Opening each folder inside the array then gathering all files that have ???_* (which represents mod_ bin_ lib_ thm_, etc). Then each file is sourced as it is found.
+The eb3_systemFolders is an array of all folders in the config file. Opening each folder inside the array then gathering all files that have ```???_*``` (which represents **mod_, bin_, lib_, thm_**, etc). Then each file is sourced as it is found.
 
 ```shell
 # Source load each file for testing with in the current environment being installed
@@ -65,11 +65,9 @@ done
 
 ## Creating your own module
 
-**NOTE**
-Read the [Line by Line](Modules#Line_by_Line) section to understand the file structure, to sum the basic requirement up is to start each module with ```mod_```. This will automatically source the file upon loading the system.
+**NOTE:** Read the [Line by Line](Modules#Line+by+Line) section to understand the file structure, to sum the basic requirement up is to start each module with ```mod_```. This will automatically source the file upon loading the system.
 
-**NOTE**
-Make sure you place all commands inside a function or it will run on each load and not be called any other time.
+**NOTE:** Make sure you place all commands inside a function or it will run on each load and not be called any other time.
 
 Creating modules for **eb3** has been designed to be extremely simple and have many features using builtins, and access to predefined variables.
 
