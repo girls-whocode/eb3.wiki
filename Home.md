@@ -4,7 +4,7 @@ Take a look at the [Installation](Installation) More documentation will come!
 
 |   |   |   |   |
 |---|---|---|---|
-| <img src="./images/icons/application_executable.png" style="border-radius: 50%; vertical-align: middle; width: 32px; height: auto; aspect-ratio: attr(width) / attr(height);" width="32px" /> **Modules** | <img src="./images/icons/applications_other.png" style="border-radius: 50%; vertical-align: middle; width: 32px; height: auto; aspect-ratio: attr(width) / attr(height);" width="32px" /> Libraries | <img src="./images/icons/applications_system.png" style="border-radius: 50%; vertical-align: middle; width: 32px; height: auto; aspect-ratio: attr(width) / attr(height);" width="32px" /> Binaries | <img src="./images/icons/desktop_preferences_theme.png" style="border-radius: 50%; vertical-align: middle; width: 32px; height: auto; aspect-ratio: attr(width) / attr(height);" width="32px" /> Over Rides |
+| <img src="./images/icons/application_executable.png" width="32px" /> **Modules** | <img src="./images/icons/applications_other.png" width="32px" /> Libraries | <img src="./images/icons/applications_system.png" width="32px" /> Binaries | <img src="./images/icons/desktop_preferences_theme.png" width="32px" /> Over Rides |
 
 ## What is this?
 
