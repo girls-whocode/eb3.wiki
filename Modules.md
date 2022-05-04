@@ -65,7 +65,7 @@ done
 
 ## Creating your own module
 
-**NOTE:** Read the [Line by Line](Modules#Line+by+Line) section to understand the file structure, to sum the basic requirement up is to start each module with ```mod_```. This will automatically source the file upon loading the system.
+**NOTE:** Read the [Line by Line](Modules#Line by Line) section to understand the file structure, to sum the basic requirement up is to start each module with ```mod_```. This will automatically source the file upon loading the system.
 
 **NOTE:** Make sure you place all commands inside a function or it will run on each load and not be called any other time.
 
@@ -76,6 +76,12 @@ Creating modules for **eb3** has been designed to be extremely simple and have m
 When there is an update to the **ebv3** system, any custom made modules, libraries, themes, and overrides will not be changes. If you would like to change the behavior of a system module, use the override system which will be explained in more details there.
 
 ## Do's and Do not's
+
+Directly modifying the **ebv3** system files will be overwritten on the next update.
+
+If you find a bug, please report it to the Issue tracker and someone will try to resolve it as quickly as possible.
+If you would like to over ride a function, look at the Over Ride section of this Wiki for more information on how to handle these changes.
+If you would like to add functionality to the system, place your custom mod_file thm_file lib_file in the appropiate directory under the bin folder, these files will not change or be removed upon upgrade.
 
 ## Functions
 
