@@ -1,6 +1,6 @@
-## Description
+# Description
 
-This will check and install the following packages if not already installed:
+Installing EB3 will check for and install the following packages if not already installed:
 
 * [jq](https://stedolan.github.io/jq/download/) - jq is a lightweight and flexible command-line JSON processor.
 * [git](https://git-scm.com/) - Git is a free and open source distributed version control system
@@ -11,9 +11,9 @@ This will check and install the following packages if not already installed:
 * [rar](https://pkgs.org/download/rar) - Another compression utility
 * [gzip](https://pkgs.org/download/gzip) - Another great compression utility
 
-as well as the EB3 system. The installation location will default to the ~/.local/bin/
+The installation for the EB3 binaries location defaults to the ~/.local/bin/
 
-## To install
+## To Use
 
 ```shell
 git clone https://github.com/girls-whocode/eb3.git
@@ -22,7 +22,7 @@ cd eb3
 # close and reopen terminal
 ```
 
-## Line by line walk through
+## Line by Line Walk Through
 
 ```shell
 # Start a timer to evaluate for total time to install
@@ -65,6 +65,8 @@ else
  error "Installation startup" > "${eb3_LogsPath}install.log"
 fi
 ```
+
+Take a look at the [Binaries](Binaries), [Modules](Modules), and [Libraries](Libraries) sections to understand what each file being sourced does
 
 ```shell
 # Source load each file for testing with in the current environment being installed
@@ -172,8 +174,8 @@ rsync -aqr "${scriptLocation}$(config_get dirSeparator)" "${defaultInstallBaseDi
 # Remove files unneeded in the installation folder
 rm_files=(".git" ".gitignore" ".shellcheckrc" "install.sh" ".github" ".dist" "${defaultInstallBaseDirectory}bin/cache/.gitkeep" "${defaultInstallBaseDirectory}var/logs/.gitkeep" "${defaultInstallBaseDirectory}usr/overrides/.gitkeep" "${defaultInstallBaseDirectory}var/backup/.gitkeep" "${defaultInstallBaseDirectory}var/dirjump/.gitkeep")
 for rm_file in "${rm_files[@]}"; do
-	success "Cleanup file ${rm_file}" >> "${eb3_LogsPath}install.log"
-	rm -rf "${defaultInstallBaseDirectory}$(config_get dirSeparator)${rm_file}"
+ success "Cleanup file ${rm_file}" >> "${eb3_LogsPath}install.log"
+ rm -rf "${defaultInstallBaseDirectory}$(config_get dirSeparator)${rm_file}"
 done
 ```
 
@@ -181,9 +183,9 @@ done
 # Create the logrotate file for each user
 printf "%s {\n\tsu %s %s\n\tnotifempty\n\tcopytruncate\n\tweekly\n\trotate 52\n\tcompress\n\tmissingok\n}\n" "${defaultInstallBaseDirectory}var$(config_get dirSeparator)logs$(config_get dirSeparator)startup.log" "${USER}" "${USER}" | sudo tee "$(config_get dirSeparator)etc$(config_get dirSeparator)logrotate.d$(config_get dirSeparator)eb3_${USER}" >/dev/null
 if [ $? -eq 0 ]; then
-	success "LogRotate Config file created during installation" >> "${eb3_LogsPath}install.log"
+ success "LogRotate Config file created during installation" >> "${eb3_LogsPath}install.log"
 else
-	warn "LogRotate Config file failed during installation" >> "${eb3_LogsPath}install.log"
+ warn "LogRotate Config file failed during installation" >> "${eb3_LogsPath}install.log"
 fi
 ```
 
