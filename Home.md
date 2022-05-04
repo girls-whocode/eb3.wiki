@@ -2,9 +2,7 @@
 
 Take a look at the [Installation](Installation) More documentation will come!
 
-|   |   |   |   |
-|---|---|---|---|
-| <img src="./images/icons/application_executable.png" width="32px" /> **Modules** | <img src="./images/icons/applications_other.png" width="32px" /> Libraries | <img src="./images/icons/applications_system.png" width="32px" /> Binaries | <img src="./images/icons/desktop_preferences_theme.png" width="32px" /> Over Rides |
+<img src="./images/icons/here_start.png" width="32px" /> Overview | <img src="./images/icons/application_executable.png" width="32px" /> Modules | <img src="./images/icons/applications_other.png" width="32px" /> Libraries | <img src="./images/icons/applications_system.png" width="32px" /> Binaries | <img src="./images/icons/desktop_preferences_theme.png" width="32px" /> Over Rides |
 
 ## What is this?
 
