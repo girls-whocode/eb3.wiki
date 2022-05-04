@@ -73,6 +73,8 @@ Creating modules for **eb3** has been designed to be extremely simple and have m
 
 ## Updating modules
 
+When there is an update to the **ebv3** system, any custom made modules, libraries, themes, and overrides will not be changes. If you would like to change the behavior of a system module, use the override system which will be explained in more details there.
+
 ## Do's and Do not's
 
 ## Functions

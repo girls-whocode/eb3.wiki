@@ -2,6 +2,10 @@
 
 Take a look at the [Installation](Installation) More documentation will come!
 
+|   |   |   |   |
+|---|---|---|---|
+| <img src="./images/icons/application_executable.png" style="border-radius: 50%; vertical-align: middle; width: 32px; height: auto; aspect-ratio: attr(width) / attr(height);" /> **Modules** | <img src="./images/icons/applications_other.png" style="border-radius: 50%; vertical-align: middle; width: 32px; height: auto; aspect-ratio: attr(width) / attr(height);" /> Libraries | <img src="./images/icons/applications_system.png" style="border-radius: 50%; vertical-align: middle; width: 32px; height: auto; aspect-ratio: attr(width) / attr(height);" /> Binaries | <img src="./images/icons/desktop_preferences_theme.png" style="border-radius: 50%; vertical-align: middle; width: 32px; height: auto; aspect-ratio: attr(width) / attr(height);" /> Over Rides |
+
 ## What is this?
 
 **eb3** (Enhanced BASH v3), started in theory and became several mini scripts cluttered throughout my directory structure for easy quick commands to run routine tasks as a system administrator; whereas now **eb3** has evolved over a long period of time for ease of use, manulipation, and portability. Although this particular version is still fairly new, over the past decade I have been collecting, building, customizing and designing scripts to make the terminal experience easier to use by reducing mundane commands with long arguments as well as make it universal between different distributions of Linux as possible.
