@@ -1,6 +1,5 @@
 # Description
-
-Installing EB3 will check for and install the following packages if not already installed:
+Run with the user who will be using EBv3, Install will prompt for sudo when needed. Installing EB3 will check for and install the following packages if not already installed:
 
 * [jq](https://stedolan.github.io/jq/download/) - jq is a lightweight and flexible command-line JSON processor.
 * [git](https://git-scm.com/) - Git is a free and open source distributed version control system
@@ -18,7 +17,8 @@ The installation for the EB3 binaries location defaults to the ~/.local/bin/
 ```shell
 git clone https://github.com/girls-whocode/eb3.git
 cd eb3
-./install.sh # sudo will be required to install the dependancy files and update the package list
+# Run with the user who will be using EBv3, Install will prompt for sudo when needed.
+./install.sh
 # close and reopen terminal
 ```
 
